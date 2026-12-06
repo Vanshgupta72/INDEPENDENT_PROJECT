@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+.env.*
+
+# Runtime attendance records (may contain personal data)
+attendance.xlsx
+data/
+*.log
+*.tmp
+~$*.xlsx
+
+# Biometric reference images - keep local and consent-protected
+KNOWN_IMAGES/
+known_images/
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
